@@ -1,0 +1,13 @@
+node_modules
+dist
+.angular
+.git
+.gitattributes
+.env
+.env.*
+*.log
+.idea
+.vscode
+.vs
+.DS_Store
+Thumbs.db
