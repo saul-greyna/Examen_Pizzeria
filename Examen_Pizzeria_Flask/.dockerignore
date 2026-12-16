@@ -1,0 +1,15 @@
+.git
+.gitattributes
+venv
+.venv
+__pycache__
+**/__pycache__
+*.pyc
+.env
+.env.*
+*.log
+.idea
+.vscode
+.vs
+.DS_Store
+Thumbs.db
