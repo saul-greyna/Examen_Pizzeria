@@ -1,0 +1,16 @@
+.git
+.gitattributes
+Examen_Pizzeria_Angular/node_modules
+Examen_Pizzeria_Flask/__pycache__
+**/__pycache__
+**/*.pyc
+.env
+.env.*
+*.log
+.idea
+.vscode
+.vs
+.DS_Store
+Thumbs.db
+docker-compose.yml
+compose.yaml
